@@ -2,11 +2,16 @@ from django.contrib.auth.models import AbstractUser
 from django.db import models
 
 class User(AbstractUser):
+    # Убираем ненужные поля
+    first_name = None
+    last_name = None
+    date_joined = None
+    last_login = None
+
+
     email = models.EmailField(unique=True)
 
-    # login в Room = username в Django
-    # pass в Room = password (хэшируется автоматически)
-
+    # Обязательные поля: username (логин), password, email
     REQUIRED_FIELDS = ['email']
 
     def __str__(self):

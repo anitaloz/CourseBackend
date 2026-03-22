@@ -9,4 +9,5 @@ urlpatterns = [
     path('api/v1/categories/', include('apps.categories.urls')),
     path('api/v1/quiz/', include('apps.quiz.urls')),
     path('api/v1/srs/', include('apps.srs.urls')),
+    path('api/v1/mistakes/', include('apps.mistakes_algorithm.urls')),
 ]
